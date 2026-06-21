@@ -1,0 +1,13 @@
+condition,pipeline,num_images,total_detections,avg_confidence,detections_per_image
+clear,A_Raw,40,189,0.5224,4.725
+clear,B_Blanket_CLAHE,40,184,0.5144,4.6
+clear,C_Adaptive,40,193,0.5131,4.825
+fog,A_Raw,40,146,0.6082,3.65
+fog,B_Blanket_CLAHE,40,164,0.6124,4.1
+fog,C_Adaptive,40,160,0.6129,4.0
+haze,A_Raw,40,159,0.5789,3.975
+haze,B_Blanket_CLAHE,40,204,0.5497,5.1
+haze,C_Adaptive,40,201,0.5511,5.025
+rain,A_Raw,40,258,0.5808,6.45
+rain,B_Blanket_CLAHE,40,275,0.5742,6.875
+rain,C_Adaptive,40,271,0.5779,6.775

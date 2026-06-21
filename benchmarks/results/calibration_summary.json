@@ -1,0 +1,306 @@
+{
+  "per_class_val": {
+    "bike": {
+      "precision": 0.9061,
+      "recall": 0.9304,
+      "mAP50": 0.9728
+    },
+    "helmet": {
+      "precision": 0.9223,
+      "recall": 0.8705,
+      "mAP50": 0.9264
+    },
+    "no-helmet": {
+      "precision": 0.9045,
+      "recall": 0.8476,
+      "mAP50": 0.9195
+    },
+    "number-plate": {
+      "precision": 0.9508,
+      "recall": 0.9419,
+      "mAP50": 0.9748
+    }
+  },
+  "calibration": {
+    "bike": {
+      "n_gt": 1047,
+      "n_fn": 34,
+      "tp_conf_mean": 0.8261,
+      "tp_conf_p10": 0.5867,
+      "fp_conf_mean": 0.324,
+      "fp_conf_p90": 0.6674,
+      "sweep": {
+        "0.1": {
+          "precision": 0.7923,
+          "recall": 0.9618,
+          "tp": 1007,
+          "fp": 264
+        },
+        "0.2": {
+          "precision": 0.839,
+          "recall": 0.9503,
+          "tp": 995,
+          "fp": 191
+        },
+        "0.25": {
+          "precision": 0.8543,
+          "recall": 0.9408,
+          "tp": 985,
+          "fp": 168
+        },
+        "0.3": {
+          "precision": 0.8743,
+          "recall": 0.9303,
+          "tp": 974,
+          "fp": 140
+        },
+        "0.4": {
+          "precision": 0.8923,
+          "recall": 0.9179,
+          "tp": 961,
+          "fp": 116
+        },
+        "0.5": {
+          "precision": 0.9105,
+          "recall": 0.894,
+          "tp": 936,
+          "fp": 92
+        },
+        "0.6": {
+          "precision": 0.9344,
+          "recall": 0.8577,
+          "tp": 898,
+          "fp": 63
+        },
+        "0.7": {
+          "precision": 0.9657,
+          "recall": 0.8061,
+          "tp": 844,
+          "fp": 30
+        },
+        "0.8": {
+          "precision": 0.9865,
+          "recall": 0.766,
+          "tp": 802,
+          "fp": 11
+        },
+        "0.9": {
+          "precision": 0.9968,
+          "recall": 0.5864,
+          "tp": 614,
+          "fp": 2
+        }
+      }
+    },
+    "helmet": {
+      "n_gt": 1792,
+      "n_fn": 117,
+      "tp_conf_mean": 0.7326,
+      "tp_conf_p10": 0.465,
+      "fp_conf_mean": 0.2236,
+      "fp_conf_p90": 0.496,
+      "sweep": {
+        "0.1": {
+          "precision": 0.743,
+          "recall": 0.923,
+          "tp": 1654,
+          "fp": 572
+        },
+        "0.2": {
+          "precision": 0.8228,
+          "recall": 0.904,
+          "tp": 1620,
+          "fp": 349
+        },
+        "0.25": {
+          "precision": 0.8485,
+          "recall": 0.894,
+          "tp": 1602,
+          "fp": 286
+        },
+        "0.3": {
+          "precision": 0.8727,
+          "recall": 0.8873,
+          "tp": 1590,
+          "fp": 232
+        },
+        "0.4": {
+          "precision": 0.9127,
+          "recall": 0.8571,
+          "tp": 1536,
+          "fp": 147
+        },
+        "0.5": {
+          "precision": 0.9453,
+          "recall": 0.8298,
+          "tp": 1487,
+          "fp": 86
+        },
+        "0.6": {
+          "precision": 0.9613,
+          "recall": 0.7896,
+          "tp": 1415,
+          "fp": 57
+        },
+        "0.7": {
+          "precision": 0.9746,
+          "recall": 0.707,
+          "tp": 1267,
+          "fp": 33
+        },
+        "0.8": {
+          "precision": 0.9884,
+          "recall": 0.4771,
+          "tp": 855,
+          "fp": 10
+        },
+        "0.9": {
+          "precision": 1.0,
+          "recall": 0.0368,
+          "tp": 66,
+          "fp": 0
+        }
+      }
+    },
+    "no-helmet": {
+      "n_gt": 820,
+      "n_fn": 58,
+      "tp_conf_mean": 0.7109,
+      "tp_conf_p10": 0.4117,
+      "fp_conf_mean": 0.2053,
+      "fp_conf_p90": 0.4868,
+      "sweep": {
+        "0.1": {
+          "precision": 0.7291,
+          "recall": 0.9159,
+          "tp": 751,
+          "fp": 279
+        },
+        "0.2": {
+          "precision": 0.817,
+          "recall": 0.8927,
+          "tp": 732,
+          "fp": 164
+        },
+        "0.25": {
+          "precision": 0.8429,
+          "recall": 0.8768,
+          "tp": 719,
+          "fp": 134
+        },
+        "0.3": {
+          "precision": 0.8704,
+          "recall": 0.8683,
+          "tp": 712,
+          "fp": 106
+        },
+        "0.4": {
+          "precision": 0.9127,
+          "recall": 0.8415,
+          "tp": 690,
+          "fp": 66
+        },
+        "0.5": {
+          "precision": 0.9364,
+          "recall": 0.8085,
+          "tp": 663,
+          "fp": 45
+        },
+        "0.6": {
+          "precision": 0.9594,
+          "recall": 0.7488,
+          "tp": 614,
+          "fp": 26
+        },
+        "0.7": {
+          "precision": 0.9796,
+          "recall": 0.6439,
+          "tp": 528,
+          "fp": 11
+        },
+        "0.8": {
+          "precision": 0.991,
+          "recall": 0.4012,
+          "tp": 329,
+          "fp": 3
+        },
+        "0.9": {
+          "precision": 1.0,
+          "recall": 0.0451,
+          "tp": 37,
+          "fp": 0
+        }
+      }
+    },
+    "number-plate": {
+      "n_gt": 826,
+      "n_fn": 13,
+      "tp_conf_mean": 0.7771,
+      "tp_conf_p10": 0.6677,
+      "fp_conf_mean": 0.2596,
+      "fp_conf_p90": 0.5765,
+      "sweep": {
+        "0.1": {
+          "precision": 0.8739,
+          "recall": 0.9818,
+          "tp": 811,
+          "fp": 117
+        },
+        "0.2": {
+          "precision": 0.9084,
+          "recall": 0.9722,
+          "tp": 803,
+          "fp": 81
+        },
+        "0.25": {
+          "precision": 0.9309,
+          "recall": 0.9625,
+          "tp": 795,
+          "fp": 59
+        },
+        "0.3": {
+          "precision": 0.9427,
+          "recall": 0.9552,
+          "tp": 789,
+          "fp": 48
+        },
+        "0.4": {
+          "precision": 0.9512,
+          "recall": 0.9431,
+          "tp": 779,
+          "fp": 40
+        },
+        "0.5": {
+          "precision": 0.966,
+          "recall": 0.9286,
+          "tp": 767,
+          "fp": 27
+        },
+        "0.6": {
+          "precision": 0.9806,
+          "recall": 0.9177,
+          "tp": 758,
+          "fp": 15
+        },
+        "0.7": {
+          "precision": 0.9877,
+          "recall": 0.8777,
+          "tp": 725,
+          "fp": 9
+        },
+        "0.8": {
+          "precision": 0.9931,
+          "recall": 0.6998,
+          "tp": 578,
+          "fp": 4
+        },
+        "0.9": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "tp": 0,
+          "fp": 0
+        }
+      }
+    }
+  }
+}

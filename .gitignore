@@ -1,0 +1,43 @@
+# === Secrets (NEVER commit) ===
+.env
+.streamlit/secrets.toml
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# === Training / run artifacts ===
+runs/
+models/finetune_val_preds/
+
+# === Large datasets (downloaded via setup, NOT committed) ===
+data/helmet_dataset/
+data/helmet_dataset_clean/
+data/helmet_dataset_cleantrain/
+data/license_plate/
+data/dawn/
+data/evidence/
+data/_video_tmp/
+data/_pipeline_tmp/
+data/samples/_out/
+data/test_*.db
+data/*test*.db
+
+# === Models: ignore all weights EXCEPT the few the demo/pipeline needs ===
+models/*.pt
+!models/yolo11n_helmet_clean.pt
+!models/yolo11n_helmet_v2.pt
+models/pretrained/*
+!models/pretrained/yolo11n.pt
+
+# === Committed demo essentials (explicitly kept so the hosted demo works) ===
+# data/violations.db         (seeded SQLite DB — the dashboard's data)
+# data/camera_configs/*.json (per-camera zones/lines for spatial violations)
+# data/samples/*.jpg         (example images)
+# data/samples/demo_clip.mp4 (video-mode demo clip)
+# These are NOT matched by the dataset rules above, so they remain tracked.

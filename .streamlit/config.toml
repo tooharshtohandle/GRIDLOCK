@@ -1,0 +1,27 @@
+# Streamlit configuration for the Gridlock dashboard.
+# Tuned for Streamlit Community Cloud (headless, CPU-only) but safe locally too.
+
+[server]
+# Cloud runs headless; setting this avoids the "open a browser" attempt and
+# the email prompt on first run.
+headless = true
+# Keep the upload cap modest so a stray large file can't OOM the free tier.
+maxUploadSize = 50
+# Streamlit Cloud terminates inactive WebSocket connections; disabling the
+# CORS/XSRF dance is unnecessary, so we leave the secure defaults in place.
+
+[browser]
+# Do not phone home with usage stats.
+gatherUsageStats = false
+
+[theme]
+# Clean dark theme that matches the tier colour-coding used in the log tab.
+base = "dark"
+primaryColor = "#00C2A8"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#1A1F2B"
+textColor = "#FAFAFA"
+
+[runner]
+# Surface uncaught exceptions in the UI rather than silently swallowing them.
+fastReruns = true

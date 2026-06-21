@@ -1,0 +1,24 @@
+# Gridlock — RUNTIME dependencies for Streamlit Community Cloud (CPU-only).
+#
+# Notes:
+#   * torch / torchvision are pulled in transitively by ultralytics. On
+#     Streamlit Cloud (Linux, no GPU) pip resolves the CPU wheels automatically,
+#     so we do NOT pin torch here — let ultralytics choose a compatible CPU build.
+#   * roboflow (dataset download), seaborn (benchmark charts) and anthropic
+#     (final-demo-only Claude backend) are NOT needed at dashboard runtime and
+#     are deliberately omitted to stay under the free-tier ~1GB memory budget.
+#   * Gemini uses the `google-genai` SDK (imported as `from google import genai`).
+#
+streamlit>=1.36
+ultralytics>=8.2.0
+opencv-python-headless
+easyocr
+numpy
+pandas
+matplotlib
+openai
+google-genai
+python-dotenv
+Pillow
+scikit-learn
+pyyaml
